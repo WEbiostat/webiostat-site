@@ -10,6 +10,7 @@ W.E. offers end-to-end biostatistics consulting for clinical trials, delivered p
 - Data Standards & Management: SDTM mapping & specification, ADaM dataset design & specification, Define-XML development, Reviewer's Guide (cSDRG / ADRG) development, data management advisory
 - Programming & Analysis: statistical programming (SAS/R), statistical analysis execution
 - Quality Review: statistical document & output review (Protocol/SAP/CSR, etc.)
+- Working with CROs: an alternative to outsourcing biostatistics to a CRO, or alongside your existing CRO (quote review, independent review of CRO SAPs and outputs)
 - Real-World Data Analysis: claims database analysis, retrospective study design & publication support
 
 ## Therapeutic areas
