@@ -24,12 +24,12 @@
   var STORAGE_KEY = 'we-lang';
 
   var metaTitles = {
-    zh: 'W.E. — 生物統計顧問｜與您並肩合作',
-    en: 'W.E. — Clinical Biostatistics Consulting, Partnered With You'
+    zh: '臨床試驗統計・查驗登記與學術研究統計分析｜W.E. 個人生物統計顧問',
+    en: 'W.E. — Independent Biostatistics Consultant, Partnered With You'
   };
   var metaDescriptions = {
-    zh: 'W.E. 由資深生物統計師親自主導，提供臨床試驗統計設計、SAP、SDTM/ADaM、統計程式與品質審查等顧問服務。',
-    en: 'W.E. offers clinical biostatistics consulting for biotech and pharma sponsors — study design, SAP, SDTM/ADaM, statistical programming, and quality review, led personally by a senior biostatistician.'
+    zh: 'W.E. 威迪統計顧問工作室，由資深生物統計師親自執行，提供臨床試驗統計、藥品與醫療器材查驗登記統計支援、醫師學術研究與論文統計分析服務，涵蓋樣本數計算、SAP、SDTM/ADaM、SAS/R 統計程式與統計報告審查。',
+    en: 'W.E. is an independent, one-person practice offering clinical biostatistics consulting for biotech and pharma sponsors — study design, SAP, SDTM/ADaM, statistical programming, and quality review, led personally by a senior biostatistician.'
   };
 
   function getSavedLang() {
@@ -265,6 +265,24 @@
         }
       });
   }
+
+  /* ---------------- FAQ ---------------- */
+  var faqTabs = Array.prototype.slice.call(document.querySelectorAll('.faq-tab'));
+  var faqPanels = Array.prototype.slice.call(document.querySelectorAll('[data-faq-panel]'));
+
+  faqTabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      var target = tab.getAttribute('data-faq');
+      faqTabs.forEach(function (t) {
+        var isActive = t === tab;
+        t.classList.toggle('is-active', isActive);
+        t.setAttribute('aria-selected', isActive ? 'true' : 'false');
+      });
+      faqPanels.forEach(function (panel) {
+        panel.hidden = panel.getAttribute('data-faq-panel') !== target;
+      });
+    });
+  });
 
   /* ---------------- Init ---------------- */
   if (langToggle) {
